@@ -291,6 +291,7 @@ function StickyWrap({
           overflow: 'hidden',
           scrollbarGutter: 'stable',
         }}
+        css={scrollBarStyles}
         role="presentation"
       >
         {cloneElement(
