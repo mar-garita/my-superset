@@ -224,9 +224,10 @@ function StickyWrap({
   let footerTable: ReactElement | undefined;
   let bodyTable: ReactElement | undefined;
 
+  const scrollBarWith = '8px';
   const scrollBarStyles = css`
     &::-webkit-scrollbar {
-      width: 8px;
+      width: ${scrollBarWith};
       height: 8px;
     }
     &::-webkit-scrollbar-track {
@@ -290,6 +291,7 @@ function StickyWrap({
         style={{
           overflow: 'hidden',
           scrollbarGutter: 'stable',
+          paddingRight: scrollBarWith,
         }}
         role="presentation"
       >
